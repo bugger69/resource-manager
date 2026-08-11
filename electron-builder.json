@@ -1,0 +1,19 @@
+{
+    "appId": "com.aatreya.prepare",
+    "files": [
+        "dist-react",
+        "dist-electron"
+    ],
+    "extraResources" : ["dist-electron/preload.cts", "src/assets"],
+    "icon": "./desktopIcon.png",
+    "mac": {
+        "target": "dmg"
+    },
+    "linux": {
+        "target": "AppImage",
+        "category": "Utility"
+    },
+    "win": {
+        "target": ["portable", "msi"]
+    }
+}
